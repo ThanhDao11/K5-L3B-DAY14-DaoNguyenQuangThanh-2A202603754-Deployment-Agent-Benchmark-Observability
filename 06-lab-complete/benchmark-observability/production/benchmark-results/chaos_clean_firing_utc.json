@@ -1,0 +1,10 @@
+﻿{
+    "AgentHighErrorRate":  {
+                               "observed":  "2026-11-26T14:08:46.8129733Z",
+                               "activeAt":  "2026-11-26T14:07:42.401817116Z"
+                           },
+    "AgentHighLatencyP95":  {
+                                "observed":  "2026-11-26T14:09:42.7833851Z",
+                                "activeAt":  "2026-11-26T14:07:42.401817116Z"
+                            }
+}
